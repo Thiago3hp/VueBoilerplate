@@ -6,8 +6,8 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: () => import('@/views/dashboard.vue')
-    }
+      component: () => import('@/views/Narv-Bar.vue')
+    },
   ],
 })
 
