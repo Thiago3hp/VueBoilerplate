@@ -1,10 +1,9 @@
 <script setup>
-import layoutDefault from "./layouts/NarvBar.vue";
-
+import LayBar from './layouts/LayBar.vue';
 </script>
 
 <template>
-  <layout-default />
+  <LayBar/>
 </template>
 
 <style scoped></style>
