@@ -1,0 +1,53 @@
+:root{
+  /* paleta baseada no painel atual */
+  --panel-bg: #2f363d;           /* fundo do painel */
+  --panel-surface: #39424a;      /* superfície/summary */
+  --panel-border: rgba(97,88,88,0.5);
+  --panel-text: #e6eef3;         /* texto principal */
+  --panel-muted: #bfc7cc;        /* texto secundário */
+  --panel-accent: #6ea8ff;       /* botões/links */
+  --panel-radius: 8px;
+}
+/* links e botões */
+.panel-theme .btn {
+  color: var(--panel-text);
+  background: transparent;
+  border: none;
+  padding: 0.4rem;
+  white-space: nowrap;
+}
+/* inputs responsivos dentro do painel */
+.panel-theme .input {
+  min-width: 120px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+/* regras para lidar com palavras muito longas */
+.panel-theme,
+.panel-theme * {
+  -webkit-font-smoothing: antialiased;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+.overflow-x-auto {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+.sub-item {
+  display: flex;
+  justify-content: flex-start; /* alinha à esquerda */
+}
+.area-texto {
+  flex: 1;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  box-sizing: border-box;
+}
+.mt-2 { margin-top: 0.5rem; }
+.text-muted { color: rgba(0,0,0,0.5); }
+.main-content {
+  padding: 1rem;
+}

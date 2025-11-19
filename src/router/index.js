@@ -4,18 +4,16 @@ const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
-      path: '',
+      path: '/',
       name: 'layout',
       component: () => import('@/layouts/LayBar.vue'),
-    //   children: [
-    //   {
-    //     path: '',
-    //     name : 'home',
-    //     component: () => import('@/views/Home-.vue')
-    //   }
-    // ]
-  }
+    },
+    {
+      // path: '/login',
+      // name: 'login',
+      // component: () =>import(),
+      // esperando o login
+    },
  ],
 })
-
 export default router

@@ -1,5 +1,5 @@
 <script setup>
-import LayBar from './layouts/LayBar.vue';
+import LayBar from '@/layouts/LayBar.vue';
 </script>
 
 <template>
@@ -7,3 +7,4 @@ import LayBar from './layouts/LayBar.vue';
 </template>
 
 <style scoped></style>
+/
